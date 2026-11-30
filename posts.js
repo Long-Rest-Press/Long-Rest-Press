@@ -113,6 +113,9 @@ window.SITE = {
     { title: "Exotics Drop 05: Sentinel", type: "Magic Item", kindLabel: "Destiny Exotics", fandom: "Destiny", guide: "destiny-exotics.html", inspired: "Destiny 2 Exotic weapons armor Helm of Saint-14 Bastion Arbor Warden Edge of Action Vexcalibur Aegis Vex Mythoclast Lantern of Osiris Gate Lord's Eye Vault of Glass Void", date: "2026-11-30", version: "v0.1 Playtest", url: "destiny-exotics-drop-05.html", image: "",
       summary: "Nine items released with the Sentinel: Helm of Saint-14, Bastion, Arbor Warden, Edge of Action, Vexcalibur, The Aegis, Vex Mythoclast, The Lantern of Osiris, and The Gate Lord's Eye." },
 
+    { title: "Storm Mouse Patron",   type: "Subclass", class: "Warlock",   fandom: "Pokémon", inspired: "Pokemon Pichu Pikachu Raichu Alolan pika-clones Morpeko Plusle Minun Pachirisu Dedenne Togedemaru Emolga Mimikyu Pawmot Thunderbolt Volt Tackle Thunderstone electric mouse lightning", date: "2026-11-30", version: "v0.1 Playtest", url: "storm-mouse-patron.html", image: "",
+      summary: "A crackling storm spirit rides your shoulder. Evolve from a sparkling that shocks itself to a full storm, then take the stone, surf the current, or stay small forever, while Kindred invocations borrow a trick from every other class." },
+
     {
       title: "Destiny Overview & Chassis",
       kindLabel: "Shared subclass rules",
