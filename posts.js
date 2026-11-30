@@ -107,6 +107,12 @@ window.SITE = {
     { title: "The Iron Lords",       type: "Setting", fandom: "Destiny", inspired: "Destiny Rise of Iron Dark Age faction Risen knights Radegast Saladin Jolder Perun Efrideet Skorri Timur Silimar Gheleon Felwinter Warlords SIVA Iron Banner Iron Wolves Renown", date: "2026-11-23", version: "v0.1 Playtest", url: "iron-lords.html", image: "",
       summary: "Risen knights of a Dark Age who protect the powerless instead of ruling them: a reskin key for any fantasy world, the Code of Iron, ten Lords, Renown ranks, the Iron Banner, and five adventure hooks." },
 
+    // ---- Sentinel drop (subclass first so it's the featured release; its Exotics drop follows) ----
+    { title: "Oath of the Sentinel", type: "Subclass", class: "Paladin",   fandom: "Destiny", guide: "destiny-overview.html", inspired: "Sentinel Destiny 2 Titan Void Sentinel Shield Ward of Dawn Weapons of Light Void Overshield Magnetic Grenade Shield Throw Bastion Unbreakable Last City", date: "2026-11-30", version: "v0.1 Playtest", url: "oath-of-the-sentinel.html", image: "",
+      summary: "The shield of the Last City. Overshield your allies, ricochet a thrown shield of Void Light, and raise a Ward of Dawn your enemies can't touch." },
+    { title: "Exotics Drop 05: Sentinel", type: "Magic Item", kindLabel: "Destiny Exotics", fandom: "Destiny", guide: "destiny-exotics.html", inspired: "Destiny 2 Exotic weapons armor Helm of Saint-14 Bastion Arbor Warden Edge of Action Vexcalibur Aegis Vex Mythoclast Lantern of Osiris Gate Lord's Eye Vault of Glass Void", date: "2026-11-30", version: "v0.1 Playtest", url: "destiny-exotics-drop-05.html", image: "",
+      summary: "Nine items released with the Sentinel: Helm of Saint-14, Bastion, Arbor Warden, Edge of Action, Vexcalibur, The Aegis, Vex Mythoclast, The Lantern of Osiris, and The Gate Lord's Eye." },
+
     {
       title: "Destiny Overview & Chassis",
       kindLabel: "Shared subclass rules",
@@ -187,7 +193,6 @@ window.SITE = {
     { soon: true, type: "Subclass", fandom: "Destiny", class: "Sorcerer",  guide: "destiny-overview.html", inspired: "Destiny 2 Warlock Arc",    title: "Stormcaller",  summary: "A Destiny Warlock of Arc, built on the Sorcerer. Lightning grenades, a Rift, and an Arc Super." },
     { soon: true, type: "Subclass", fandom: "Destiny", class: "Druid",     guide: "destiny-overview.html", inspired: "Destiny 2 Warlock Stasis", title: "Shadebinder",  summary: "A Destiny Warlock of Stasis, built on the Druid. Cold grenades, a Rift, and a Stasis Super." },
     { soon: true, type: "Subclass", fandom: "Destiny", class: "Bard",      guide: "destiny-overview.html", inspired: "Destiny 2 Warlock Strand", title: "Broodweaver",  summary: "A Destiny Warlock of Strand, built on the Bard. Psychic grenades, a Rift, and a Strand Super." },
-    { soon: true, type: "Subclass", fandom: "Destiny", class: "Paladin",   guide: "destiny-overview.html", inspired: "Destiny 2 Titan Void",     title: "Sentinel",     summary: "A Titan of Void, built on the Paladin. Force-damage grenades, a Barricade, and a Void Super." },
     { soon: true, type: "Subclass", fandom: "Destiny", class: "Artificer", guide: "destiny-overview.html", inspired: "Destiny 2 Titan Stasis",   title: "Behemoth",     summary: "A Titan of Stasis, built on the Artificer. Cold grenades, Stasis Crystals, a Barricade, and a Stasis Super." },
     { soon: true, type: "Subclass", fandom: "Destiny", class: "Fighter",   guide: "destiny-overview.html", inspired: "Destiny 2 Titan Strand",   title: "Berserker",    summary: "A Titan of Strand, built on the Fighter. Psychic grenades, a Barricade, and a Strand Super." },
     { soon: true, type: "Subclass", fandom: "Destiny", class: "Monk",      guide: "destiny-overview.html", inspired: "Destiny 2 Hunter Arc",     title: "Arcstrider",   summary: "A Hunter of Arc, built on the Monk. Lightning grenades, Dodge, and an Arc Super." },
