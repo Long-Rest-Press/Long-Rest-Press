@@ -116,6 +116,9 @@ window.SITE = {
     { title: "Storm Mouse Patron",   type: "Subclass", class: "Warlock",   fandom: "Pokémon", inspired: "Pokemon Pichu Pikachu Raichu Alolan pika-clones Morpeko Plusle Minun Pachirisu Dedenne Togedemaru Emolga Mimikyu Pawmot Thunderbolt Volt Tackle Thunderstone electric mouse lightning", date: "2026-11-30", version: "v0.1 Playtest", url: "storm-mouse-patron.html", image: "",
       summary: "A crackling storm spirit rides your shoulder. Evolve from a sparkling that shocks itself to a full storm, then take the stone, surf the current, or stay small forever, while Kindred invocations borrow a trick from every other class." },
 
+    { title: "Adaptive Sorcery",     type: "Subclass", class: "Sorcerer",  fandom: "Pokémon", inspired: "Pokemon Eevee eeveelutions Espeon Umbreon Sylveon Vaporeon Jolteon Flareon Leafeon Glaceon evolution stones", date: "2026-12-07", version: "v0.1 Playtest", url: "adaptive-sorcery.html", image: "",
+      summary: "Unstable magic that can become almost anything. A stone, a place, a time of day, or a deep bond tips it, and you evolve into one of eight forms." },
+
     {
       title: "Destiny Overview & Chassis",
       kindLabel: "Shared subclass rules",
@@ -218,7 +221,6 @@ window.SITE = {
     { soon: true, type: "Subclass", fandom: "Pokémon", class: "Barbarian", inspired: "Pokemon Magikarp Gyarados Mega late bloomer sea serpent",          title: "Path of the Leviathan", summary: "A warrior everyone underestimates soaks up every insult and injury, until it all comes out at once as a rampaging sea serpent." },
     { soon: true, type: "Subclass", fandom: "Pokémon", class: "Druid",     inspired: "Pokemon Cottonee Whimsicott Black White Prankster Cotton Guard",  title: "Circle of Thistledown", summary: "A wind-borne trickster who acts before anyone can react, smothers foes in sticky cotton, and slips through keyholes to leave pranks behind." },
     { soon: true, type: "Subclass", fandom: "Pokémon", class: "Fighter",   inspired: "Pokemon Scyther Scizor Kleavor dual wield",                       title: "Mantid Blade",          summary: "A blindingly fast dual wielder whose strikes build on each other, evolving into an armored steel duelist or a towering stone-axe brute." },
-    { soon: true, type: "Subclass", fandom: "Pokémon", class: "Sorcerer",  inspired: "Pokemon Eevee eeveelutions Espeon Umbreon Sylveon Vaporeon Jolteon Flareon Leafeon Glaceon", title: "Adaptive Sorcery", summary: "Unstable magic that can become almost anything. A stone, a place, a time of day, or a deep bond tips it, and you evolve into one of eight forms." },
 
     // ---- Coming soon: Spell-cialists (each subclass is built around one spell) ----
     { soon: true, type: "Subclass", fandom: "Spell-cialists", class: "Rogue",    inspired: "Mirror Image spell duplicates illusion reflections", title: "Mirrorblade",      summary: "A rogue who fights inside a crowd of their own reflections. Enemies swing at the wrong one, and at the height of the art, the reflections act on their own." },
