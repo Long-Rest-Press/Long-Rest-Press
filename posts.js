@@ -119,6 +119,9 @@ window.SITE = {
     { title: "Adaptive Sorcery",     type: "Subclass", class: "Sorcerer",  fandom: "Pokémon", inspired: "Pokemon Eevee eeveelutions Espeon Umbreon Sylveon Vaporeon Jolteon Flareon Leafeon Glaceon evolution stones", date: "2026-12-07", version: "v0.1 Playtest", url: "adaptive-sorcery.html", image: "",
       summary: "Unstable magic that can become almost anything. A stone, a place, a time of day, or a deep bond tips it, and you evolve into one of eight forms." },
 
+    { title: "Path of the Leviathan", type: "Subclass", class: "Barbarian", fandom: "Pokémon", inspired: "Pokemon Magikarp Gyarados Mega late bloomer sea serpent Splash Thrash Dragon Dance Hyper Beam Intimidate", date: "2026-12-07", version: "v0.1 Playtest", url: "path-of-the-leviathan.html", image: "",
+      summary: "A warrior everyone underestimates soaks up every insult and injury, until it all comes out at once as a rampaging sea serpent." },
+
     {
       title: "Destiny Overview & Chassis",
       kindLabel: "Shared subclass rules",
@@ -218,7 +221,6 @@ window.SITE = {
 
     // ---- Coming soon: Pokémon (one evolution line per subclass; titles are the publishable names) ----
     { soon: true, type: "Subclass", fandom: "Pokémon", class: "Artificer", inspired: "Pokemon Tinkatink Tinkatuff Tinkaton Scarlet Violet hammer scrap", title: "Scrapsmith",            summary: "A tiny smith who scavenges scrap from every fight and bolts it onto an ever-growing war hammer, until the hammer is many times their own size." },
-    { soon: true, type: "Subclass", fandom: "Pokémon", class: "Barbarian", inspired: "Pokemon Magikarp Gyarados Mega late bloomer sea serpent",          title: "Path of the Leviathan", summary: "A warrior everyone underestimates soaks up every insult and injury, until it all comes out at once as a rampaging sea serpent." },
     { soon: true, type: "Subclass", fandom: "Pokémon", class: "Druid",     inspired: "Pokemon Cottonee Whimsicott Black White Prankster Cotton Guard",  title: "Circle of Thistledown", summary: "A wind-borne trickster who acts before anyone can react, smothers foes in sticky cotton, and slips through keyholes to leave pranks behind." },
     { soon: true, type: "Subclass", fandom: "Pokémon", class: "Fighter",   inspired: "Pokemon Scyther Scizor Kleavor dual wield",                       title: "Mantid Blade",          summary: "A blindingly fast dual wielder whose strikes build on each other, evolving into an armored steel duelist or a towering stone-axe brute." },
 
