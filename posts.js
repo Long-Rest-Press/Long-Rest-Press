@@ -122,6 +122,9 @@ window.SITE = {
     { title: "Path of the Leviathan", type: "Subclass", class: "Barbarian", fandom: "Pokémon", inspired: "Pokemon Magikarp Gyarados Mega late bloomer sea serpent Splash Thrash Dragon Dance Hyper Beam Intimidate", date: "2026-12-07", version: "v0.1 Playtest", url: "path-of-the-leviathan.html", image: "",
       summary: "A warrior everyone underestimates soaks up every insult and injury, until it all comes out at once as a rampaging sea serpent." },
 
+    { title: "Circle of Thistledown", type: "Subclass", class: "Druid",     fandom: "Pokémon", inspired: "Pokemon Cottonee Whimsicott Black and White Prankster Cotton Spore Cotton Guard Encore Tailwind Sunbloom fairy grass trickster", date: "2026-12-10", version: "v0.1 Playtest", url: "circle-of-thistledown.html", image: "",
+      summary: "A mischief-maker carried on the wind who always acts first, smothers enemies in sticky cotton, and slips through keyholes to leave pranks behind." },
+
     {
       title: "Destiny Overview & Chassis",
       kindLabel: "Shared subclass rules",
