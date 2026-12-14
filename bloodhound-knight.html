@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-8M3NKL3QYM"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-8M3NKL3QYM');
+</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bloodhound Knight · Ranger Subclass · Long Rest Press</title>
+<meta name="description" content="Bloodhound Knight: a free D&amp;D 2024 Ranger subclass inspired by Elden Ring. A relentless hunter who blinks to their quarry, builds Blood Loss with every hit, and bursts it in a spray of necrotic damage.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Spectral:ital,wght@0,300;0,400;1,300&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<header class="masthead">
+  <nav><a href="browse.html">Browse</a><a href="blog.html">Blog</a><a href="about.html">About</a><a href="index.html#newsletter">Newsletter</a></nav>
+  <a class="brand" href="index.html" aria-label="Long Rest Press home">
+    <svg class="moon" viewBox="0 0 40 40" width="30" height="30" aria-hidden="true"><path d="M24 9a11 11 0 1 0 6 18 9 9 0 0 1-6-18z" fill="#d8b25a"/></svg>
+    <span>LONG REST PRESS</span>
+  </a>
+  <div class="end"><a class="btn-ghost" href="index.html#support">Support</a></div>
+</header>
+
+<main>
+<section class="hero small">
+  <a class="label sm backlink" href="browse.html?fandom=Elden%20Ring">← Elden Ring</a>
+  <span class="label gold" style="letter-spacing:.24em">Ranger subclass · D&amp;D 2024</span>
+  <h1>Bloodhound Knight</h1>
+  <p class="lede">Once you have the scent, you never lose it. Blink to your quarry, open a wound with every hit, and wear it down until it bleeds out.</p>
+  <div class="label sm credits"><span>v0.1 Playtest</span><span>Teleporting striker</span><span>New weapon: Bloodhound Claws</span><span>Inspired by Elden Ring</span></div>
+  <a class="btn-ghost pdf-download" href="pdf/bloodhound-knight.pdf" download>Download PDF</a>
+</section>
+
+<div class="doc">
+  <article class="article">
+    <blockquote>Bloodhound Knights are relentless hunters who pick up their prey's scent and never lose it. They fight hunched and feral, blink across the battlefield in a blur, and wear their quarry down until it bleeds out. A Bloodhound Knight might wield a curved greatsword or fight with claws strapped to their hands; the hunt is the same either way.</blockquote>
+    <p>A relentless hunter who blinks to their quarry, builds Blood Loss with every hit, and bursts it in a spray of necrotic damage. Inspired by the Bloodhound Knights of <em>Elden Ring</em>.</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Ranger Level</th><th>Features</th></tr></thead>
+        <tbody>
+          <tr><td>3</td><td>Bloodhound Spells, Scent of the Hunt, Blood Loss</td></tr>
+          <tr><td>7</td><td>Bloodhound's Step</td></tr>
+          <tr><td>11</td><td>Hemorrhage</td></tr>
+          <tr><td>15</td><td>Afterimage</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <section class="feature" id="bloodhound-spells">
+      <span class="lvl">Level 3</span>
+      <h2>Bloodhound Spells</h2>
+      <p>You always have these spells prepared once you reach the listed Ranger level.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Ranger Level</th><th>Spell</th></tr></thead>
+          <tbody>
+            <tr><td>3</td><td><em>Inflict Wounds</em></td></tr>
+            <tr><td>5</td><td><em>Misty Step</em></td></tr>
+            <tr><td>9</td><td><em>Blink</em></td></tr>
+            <tr><td>13</td><td><em>Dimension Door</em></td></tr>
+            <tr><td>17</td><td><em>Hold Monster</em></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="feature" id="scent-of-the-hunt">
+      <span class="lvl">Level 3</span>
+      <h2>Scent of the Hunt</h2>
+      <p>When you cast <em>Hunter's Mark</em> or move it to a new creature, you can also teleport up to 15 feet to an unoccupied space you can see within 5 feet of the marked creature. This is part of the same Bonus Action.</p>
+    </section>
+
+    <section class="feature" id="blood-loss">
+      <span class="lvl">Level 3</span>
+      <h2>Blood Loss</h2>
+      <p>When you hit the target of your <em>Hunter's Mark</em> with a weapon attack, that creature gains a Blood Loss counter.</p>
+      <ul>
+        <li><strong>Burst.</strong> When a creature has 3 Blood Loss counters, all its counters are removed and it takes 2d8 + your Wisdom modifier Necrotic damage.</li>
+        <li><strong>Clotting.</strong> After a creature suffers a burst, it can't gain Blood Loss counters until the start of your next turn.</li>
+        <li><strong>Losing the scent.</strong> A creature loses all its Blood Loss counters if your <em>Hunter's Mark</em> on it ends or moves to another creature.</li>
+        <li><strong>Bloodless creatures.</strong> The DM decides whether creatures without blood, such as some Constructs, Elementals, Oozes, or Undead, can gain Blood Loss counters.</li>
+      </ul>
+    </section>
+
+    <section class="feature" id="bloodhounds-step">
+      <span class="lvl">Level 7</span>
+      <h2>Bloodhound's Step</h2>
+      <p>As a Bonus Action, you teleport up to 15 feet to an unoccupied space you can see. Until the start of your next turn, attack rolls against you have Disadvantage as enemies strike at your afterimage.</p>
+      <p>You can use this feature a number of times equal to your Wisdom modifier (minimum of once). You regain all expended uses when you finish a Long Rest.</p>
+    </section>
+
+    <section class="feature" id="hemorrhage">
+      <span class="lvl">Level 11</span>
+      <h2>Hemorrhage</h2>
+      <p>Your Blood Loss burst now deals 4d8 + your Wisdom modifier Necrotic damage. In addition, when a creature suffers a burst from your Blood Loss, you regain one expended use of Bloodhound's Step. You can regain a use this way only once per turn.</p>
+    </section>
+
+    <section class="feature" id="afterimage">
+      <span class="lvl">Level 15</span>
+      <h2>Afterimage</h2>
+      <p>When a creature you can see targets you with an attack roll, you can expend a use of Bloodhound's Step as a Reaction. That attack roll has Disadvantage, and after it resolves, you teleport as normal for Bloodhound's Step. The Disadvantage on attacks against you lasts until the start of your next turn.</p>
+    </section>
+
+    <section class="feature" id="bloodhound-claws">
+      <span class="lvl">New Weapon</span>
+      <h2>Bloodhound Claws</h2>
+      <p><em>Martial melee weapon. Available to any character, not only this subclass.</em></p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Damage</th><th>Properties</th><th>Mastery</th><th>Weight</th><th>Cost</th></tr></thead>
+          <tbody>
+            <tr><td>1d6 Slashing</td><td>Finesse, Light, Worn</td><td>Nick</td><td>2 lb.</td><td>25 GP</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p><strong>Worn (new property).</strong> The claws are strapped to your hand. You can't be disarmed of them. While wearing them, you can still hold an object in that hand, interact with objects, and perform the Somatic components of spells. Putting on or removing claws takes an action.</p>
+    </section>
+
+    <aside class="playtest">
+      <span class="label sm gold">Playtest questions</span>
+      <p>Five things I want to hear about from your table.</p>
+      <ul>
+        <li>With Extra Attack plus Nick, the claw build lands three hits a turn and can burst every turn from level 5. Clotting caps that at one burst per round. Does a burst every turn still outpace other Rangers?</li>
+        <li>The greatsword build bursts roughly every other turn. Do both builds feel worth picking?</li>
+        <li>From level 11, regaining Bloodhound's Step on a burst could make you nearly impossible to pin down. Is it too slippery?</li>
+        <li>Scent of the Hunt gives a free 15-foot teleport every time the mark moves. Does it lead to runaway kiting?</li>
+        <li>How often does the bloodless-creature ruling come up, and do undead-heavy adventures leave the subclass without its main feature?</li>
+      </ul>
+      <span class="label sm">v0.1 Playtest: first public release</span>
+    </aside>
+
+    <aside class="signup" aria-label="Newsletter">
+      <span class="label sm gold">Join the mailing list</span>
+      <h3>Take a long rest, we'll wake you for the loot.</h3>
+      <p>New subclasses, game tips, and table-tested ideas delivered to your inbox.</p>
+      <a class="btn-gold" href="index.html#newsletter">I Cast "Subscribe"</a>
+    </aside>
+  </article>
+
+  <nav class="toc" aria-label="On this page">
+    <span class="label sm">On this page</span>
+    <ol>
+      <li><a href="#bloodhound-spells">Bloodhound Spells</a></li>
+      <li><a href="#scent-of-the-hunt">Scent of the Hunt</a></li>
+      <li><a href="#blood-loss">Blood Loss</a></li>
+      <li><a href="#bloodhounds-step">Bloodhound's Step</a></li>
+      <li><a href="#hemorrhage">Hemorrhage</a></li>
+      <li><a href="#afterimage">Afterimage</a></li>
+      <li><a href="#bloodhound-claws">Bloodhound Claws</a></li>
+    </ol>
+  </nav>
+</div>
+</main>
+
+<footer>
+  <p class="first">Long Rest Press · a Clark Consolidated label · New releases every week</p>
+  <p>Inspired by <em>Elden Ring</em> by FromSoftware and Bandai Namco Entertainment. This is unofficial fan work, not affiliated with or endorsed by either of them.</p>
+  <p>Long Rest Press content is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC.</p>
+</footer>
+</div>
+</body>
+</html>

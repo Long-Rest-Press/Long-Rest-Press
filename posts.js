@@ -125,6 +125,12 @@ window.SITE = {
     { title: "Circle of Thistledown", type: "Subclass", class: "Druid",     fandom: "Pokémon", inspired: "Pokemon Cottonee Whimsicott Black and White Prankster Cotton Spore Cotton Guard Encore Tailwind Sunbloom fairy grass trickster", date: "2026-12-10", version: "v0.1 Playtest", url: "circle-of-thistledown.html", image: "",
       summary: "A mischief-maker carried on the wind who always acts first, smothers enemies in sticky cotton, and slips through keyholes to leave pranks behind." },
 
+    // ---- Bloodhound Knight drop (subclass first so it's the featured release; Ashes of War follows) ----
+    { title: "Bloodhound Knight",    type: "Subclass", class: "Ranger",    fandom: "Elden Ring", inspired: "Elden Ring Bloodhound Knight Darriwil claws greatsword Bloodhound's Step blood loss hemorrhage Hunter's Mark teleport", date: "2026-12-14", version: "v0.1 Playtest", url: "bloodhound-knight.html", image: "",
+      summary: "A relentless hunter who blinks to their quarry, builds Blood Loss with every hit, and bursts it in a spray of necrotic damage. Fight with a curved greatsword or the new Bloodhound Claws." },
+    { title: "Ashes of War",         type: "Optional Rules", fandom: "Elden Ring", inspired: "Elden Ring weapon skills loot unique weapons Strike Buff Guard shield Kick Parry Lion's Claw Sacred Blade Quickstep Wild Strikes Bloody Slash Barricade Shield Lightning Ram Flame of the Redmanes Golden Vow Stormveil Storm Stomp Storm Blade Storm Wall Storm Assault", date: "2026-12-14", version: "v0.1 Playtest", url: "ashes-of-war.html", image: "",
+      summary: "Magical techniques bound to a weapon or shield. Martial characters find them as loot and gain a limited supply of special moves, with rules for unique weapons and 16 sample ashes." },
+
     {
       title: "Destiny Overview & Chassis",
       kindLabel: "Shared subclass rules",
@@ -194,11 +200,7 @@ window.SITE = {
     { soon: true, type: "Optional Rules", fandom: "Final Fantasy",inspired: "Final Fantasy Tactics Advance Judges", title: "Clans",    summary: "Rules for clans, rivals, and Judge-refereed engagements." },
 
     // ---- Coming soon: Elden Ring (playtest drafts) ----
-    { soon: true, type: "Subclass", fandom: "Elden Ring", class: "Ranger", inspired: "Elden Ring Bloodhound Knight Darriwil claws greatsword", title: "Bloodhound Knight", summary: "A relentless hunter who blinks to their quarry, builds Blood Loss with every hit, and bursts it in a spray of necrotic damage. Fight with a curved greatsword or the new Bloodhound Claws." },
-
     { soon: true, type: "Subclass", fandom: "Elden Ring", class: "Paladin", inspired: "Elden Ring Crucible Knight Ordovis shield tail horns wings", title: "Oath of the Crucible", summary: "A shield-and-counter knight of the primeval Crucible. Manifest a sweeping tail, then horns, then wings, and finally a breath of radiant fire." },
-
-    { soon: true, type: "Optional Rules", fandom: "Elden Ring", inspired: "Elden Ring weapon skills loot unique weapons Moonveil Dark Moon Greatsword Blasphemous Blade", title: "Ashes of War", summary: "Magical techniques bound to a weapon or shield. Martial characters find them as loot and gain a limited supply of special moves, plus rules for unique weapons like Moonveil and the Dark Moon Greatsword." },
 
     // ---- Coming soon: Destiny (playtest drafts) ----
     // guide = the shared rules page, linked from each card and (later) each subclass page.
