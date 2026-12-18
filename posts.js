@@ -131,6 +131,9 @@ window.SITE = {
     { title: "Ashes of War",         type: "Optional Rules", fandom: "Elden Ring", inspired: "Elden Ring weapon skills loot unique weapons Strike Buff Guard shield Kick Parry Lion's Claw Sacred Blade Quickstep Wild Strikes Bloody Slash Barricade Shield Lightning Ram Flame of the Redmanes Golden Vow Stormveil Storm Stomp Storm Blade Storm Wall Storm Assault", date: "2026-12-14", version: "v0.1 Playtest", url: "ashes-of-war.html", image: "",
       summary: "Magical techniques bound to a weapon or shield. Martial characters find them as loot and gain a limited supply of special moves, with rules for unique weapons and 16 sample ashes." },
 
+    { title: "Godslayer Domain",     type: "Subclass", class: "Cleric",    fandom: "Elden Ring", inspired: "Elden Ring Godskin Apostle Godskin Noble Gloam-Eyed Queen Black Flame Blade Destined Death twinblade double weapon burn giants dragons Necrotic fire", date: "2026-12-18", version: "v0.1 Playtest", url: "godslayer-domain.html", image: "",
+      summary: "A servant of a dead power that once killed gods. Set your prey burning with black flame that grows hotter the larger it is, stretch in ways no body should, and fight with the new Twinblade." },
+
     {
       title: "Destiny Overview & Chassis",
       kindLabel: "Shared subclass rules",
