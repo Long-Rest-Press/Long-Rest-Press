@@ -229,7 +229,6 @@ window.SITE = {
 
     // ---- Coming soon: Pokémon (one evolution line per subclass; titles are the publishable names) ----
     { soon: true, type: "Subclass", fandom: "Pokémon", class: "Artificer", inspired: "Pokemon Tinkatink Tinkatuff Tinkaton Scarlet Violet hammer scrap", title: "Scrapsmith",            summary: "A tiny smith who scavenges scrap from every fight and bolts it onto an ever-growing war hammer, until the hammer is many times their own size." },
-    { soon: true, type: "Subclass", fandom: "Pokémon", class: "Druid",     inspired: "Pokemon Cottonee Whimsicott Black White Prankster Cotton Guard",  title: "Circle of Thistledown", summary: "A wind-borne trickster who acts before anyone can react, smothers foes in sticky cotton, and slips through keyholes to leave pranks behind." },
     { soon: true, type: "Subclass", fandom: "Pokémon", class: "Fighter",   inspired: "Pokemon Scyther Scizor Kleavor dual wield",                       title: "Mantid Blade",          summary: "A blindingly fast dual wielder whose strikes build on each other, evolving into an armored steel duelist or a towering stone-axe brute." },
 
     // ---- Coming soon: Spell-cialists (each subclass is built around one spell) ----
