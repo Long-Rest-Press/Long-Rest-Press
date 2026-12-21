@@ -134,6 +134,9 @@ window.SITE = {
     { title: "Godslayer Domain",     type: "Subclass", class: "Cleric",    fandom: "Elden Ring", inspired: "Elden Ring Godskin Apostle Godskin Noble Gloam-Eyed Queen Black Flame Blade Destined Death twinblade double weapon burn giants dragons Necrotic fire", date: "2026-12-18", version: "v0.1 Playtest", url: "godslayer-domain.html", image: "",
       summary: "A servant of a dead power that once killed gods. Set your prey burning with black flame that grows hotter the larger it is, stretch in ways no body should, and fight with the new Twinblade." },
 
+    { title: "Oath of the Crucible", type: "Subclass", class: "Paladin",   fandom: "Elden Ring", inspired: "Elden Ring Crucible Knight Ordovis Siluria shield greatsword counter tail horns wings breath Aspects of the Crucible primordial Erdtree", date: "2026-12-21", version: "v0.1 Playtest", url: "oath-of-the-crucible.html", image: "",
+      summary: "A shield-and-counter knight of the primeval Crucible. Punish every miss, then manifest a sweeping tail, horns, wings, and finally a breath of radiant fire." },
+
     {
       title: "Destiny Overview & Chassis",
       kindLabel: "Shared subclass rules",
@@ -201,9 +204,6 @@ window.SITE = {
     { soon: true, type: "Subclass", fandom: "Final Fantasy",class: "Warlock",   inspired: "Final Fantasy FFIV FFXIV FFT Cecil",    title: "Dark Knight",  summary: "Fell Sword, The Blackest Night, and the Living Dead." },
     { soon: true, type: "Subclass", fandom: "Final Fantasy",class: "Wizard",    inspired: "Final Fantasy FFT FFXIV",               title: "Black Mage",   summary: "Charge Spell, Elemental Rhythm, and the ultimate spell: Ultima." },
     { soon: true, type: "Optional Rules", fandom: "Final Fantasy",inspired: "Final Fantasy Tactics Advance Judges", title: "Clans",    summary: "Rules for clans, rivals, and Judge-refereed engagements." },
-
-    // ---- Coming soon: Elden Ring (playtest drafts) ----
-    { soon: true, type: "Subclass", fandom: "Elden Ring", class: "Paladin", inspired: "Elden Ring Crucible Knight Ordovis shield tail horns wings", title: "Oath of the Crucible", summary: "A shield-and-counter knight of the primeval Crucible. Manifest a sweeping tail, then horns, then wings, and finally a breath of radiant fire." },
 
     // ---- Coming soon: Destiny (playtest drafts) ----
     // guide = the shared rules page, linked from each card and (later) each subclass page.
