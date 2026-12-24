@@ -137,6 +137,12 @@ window.SITE = {
     { title: "Oath of the Crucible", type: "Subclass", class: "Paladin",   fandom: "Elden Ring", inspired: "Elden Ring Crucible Knight Ordovis Siluria shield greatsword counter tail horns wings breath Aspects of the Crucible primordial Erdtree", date: "2026-12-21", version: "v0.1 Playtest", url: "oath-of-the-crucible.html", image: "",
       summary: "A shield-and-counter knight of the primeval Crucible. Punish every miss, then manifest a sweeping tail, horns, wings, and finally a breath of radiant fire." },
 
+    // ---- Confessor drop (subclass first so it's the featured release; its spell follows) ----
+    { title: "Confessor",            type: "Subclass", class: "Rogue",     fandom: "Elden Ring", inspired: "Elden Ring Confessor starting class church spy assassin interrogator inquisitor Assassin's Approach Cleric spells divine Arcane Trickster lie detection Speak with Dead", date: "2026-12-24", version: "v0.1 Playtest", url: "confessor.html", image: "",
+      summary: "The church's hidden hand: a Rogue with Cleric spells who moves unheard, hears every lie, and questions the dead, then names your sins and passes judgment with a blade." },
+    { title: "Assassin's Approach",  type: "Spell", kindLabel: "Level 1 illusion", class: "Rogue", fandom: "Elden Ring", inspired: "Elden Ring Confessor incantation silence stealth fall damage falling Bonus Action Concentration", date: "2026-12-24", version: "v0.1 Playtest", url: "assassins-approach.html", image: "",
+      summary: "The Confessor's holy silence. For up to 10 minutes you move without a sound, take no damage from falling, and have Advantage on Stealth checks." },
+
     {
       title: "Destiny Overview & Chassis",
       kindLabel: "Shared subclass rules",

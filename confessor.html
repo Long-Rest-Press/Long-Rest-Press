@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-8M3NKL3QYM"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-8M3NKL3QYM');
+</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Confessor · Rogue Subclass · Long Rest Press</title>
+<meta name="description" content="Confessor: a free D&amp;D 2024 Rogue subclass inspired by Elden Ring. A church spy and assassin with Cleric spells who hears every lie, questions the dead, and passes judgment with a blade.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Spectral:ital,wght@0,300;0,400;1,300&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<header class="masthead">
+  <nav><a href="browse.html">Browse</a><a href="blog.html">Blog</a><a href="about.html">About</a><a href="index.html#newsletter">Newsletter</a></nav>
+  <a class="brand" href="index.html" aria-label="Long Rest Press home">
+    <svg class="moon" viewBox="0 0 40 40" width="30" height="30" aria-hidden="true"><path d="M24 9a11 11 0 1 0 6 18 9 9 0 0 1-6-18z" fill="#d8b25a"/></svg>
+    <span>LONG REST PRESS</span>
+  </a>
+  <div class="end"><a class="btn-ghost" href="index.html#support">Support</a></div>
+</header>
+
+<main>
+<section class="hero small">
+  <a class="label sm backlink" href="browse.html?fandom=Elden%20Ring">← Elden Ring</a>
+  <span class="label gold" style="letter-spacing:.24em">Rogue subclass · D&amp;D 2024</span>
+  <h1>Confessor</h1>
+  <p class="lede">Move unheard, pry the truth out of the living and the dead, and pass judgment with a blade.</p>
+  <div class="label sm credits"><span>v0.1 Playtest</span><span>Divine spy and assassin</span><span>New spell: Assassin's Approach</span><span>Inspired by Elden Ring</span></div>
+  <a class="btn-ghost pdf-download" href="pdf/confessor.pdf" download>Download PDF</a>
+</section>
+
+<div class="doc">
+  <article class="article">
+    <blockquote>Confessors are the church's hidden hand: spies, interrogators, and assassins who root out heresy from within. Where the Arcane Trickster blends a rogue's skills with wizardry, the Confessor blends them with divine magic. They move unheard, pry the truth out of the living and the dead, and pass judgment with a blade.</blockquote>
+    <p>A Rogue with Cleric spells whose features are split evenly between investigation and combat. Inspired by the Confessor starting class of <em>Elden Ring</em>.</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Rogue Level</th><th>Features</th></tr></thead>
+        <tbody>
+          <tr><td>3</td><td>Spellcasting, Confessor Spells, Hear Confession, Divine Cunning</td></tr>
+          <tr><td>9</td><td>Penance</td></tr>
+          <tr><td>13</td><td>Last Rites</td></tr>
+          <tr><td>17</td><td>Judgment</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <section class="feature" id="spellcasting">
+      <span class="lvl">Level 3</span>
+      <h2>Spellcasting</h2>
+      <p>You learn to cast spells using the same progression as the Arcane Trickster (cantrips known, prepared spells, and spell slots), with these changes:</p>
+      <ul>
+        <li><strong>Spell list.</strong> You prepare spells from the Cleric spell list.</li>
+        <li><strong>Spellcasting ability.</strong> Wisdom is your spellcasting ability.</li>
+        <li><strong>Cantrips.</strong> You know <em>Guidance</em> and two other Cleric cantrips of your choice.</li>
+        <li><strong>Spellcasting focus.</strong> You can use a Holy Symbol as a Spellcasting Focus.</li>
+      </ul>
+    </section>
+
+    <section class="feature" id="confessor-spells">
+      <span class="lvl">Level 3</span>
+      <h2>Confessor Spells</h2>
+      <p>You always have these spells prepared once you reach the listed Rogue level, and they don't count against your number of prepared spells.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Rogue Level</th><th>Spells</th></tr></thead>
+          <tbody>
+            <tr><td>3</td><td><a href="#assassins-approach"><em>Assassin's Approach</em></a>, <em>Command</em>, <em>Healing Word</em></td></tr>
+            <tr><td>7</td><td><em>Silence</em>, <em>Zone of Truth</em></td></tr>
+            <tr><td>13</td><td><em>Bestow Curse</em>, <em>Speak with Dead</em></td></tr>
+            <tr><td>19</td><td><em>Divination</em>, <em>Locate Creature</em></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>You can cast <em>Assassin's Approach</em> once without a spell slot, and you regain the ability to do so when you finish a Long Rest.</p>
+    </section>
+
+    <section class="feature" id="assassins-approach">
+      <span class="lvl">New Spell</span>
+      <h2><a href="assassins-approach.html">Assassin's Approach</a></h2>
+      <p><em>Level 1 Illusion (Confessor)</em></p>
+      <ul>
+        <li><strong>Casting Time:</strong> Bonus Action</li>
+        <li><strong>Range:</strong> Self</li>
+        <li><strong>Components:</strong> V, S</li>
+        <li><strong>Duration:</strong> Concentration, up to 10 minutes</li>
+      </ul>
+      <p>A hush of holy silence settles over you. For the duration, you make no sound when you move, you take no damage from falling, and you have Advantage on Dexterity (Stealth) checks.</p>
+    </section>
+
+    <section class="feature" id="hear-confession">
+      <span class="lvl">Level 3</span>
+      <h2>Hear Confession</h2>
+      <p><em>Investigation.</em> After you spend at least 1 minute in conversation with a creature, you can use this feature to learn whether it told you a deliberate lie during that conversation. You don't learn what the truth is. You also have Advantage on Wisdom (Insight) and Charisma (Intimidation) checks against that creature for the next hour.</p>
+      <p>You can use this feature a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.</p>
+    </section>
+
+    <section class="feature" id="divine-cunning">
+      <span class="lvl">Level 3</span>
+      <h2>Divine Cunning</h2>
+      <p>Your Cunning Strike save DC equals your spell save DC. This applies to every Cunning Strike option, including the ones from Penance, so you track a single DC for everything.</p>
+    </section>
+
+    <section class="feature" id="penance">
+      <span class="lvl">Level 9</span>
+      <h2>Penance</h2>
+      <p><em>Combat.</em> You gain the following Cunning Strike options.</p>
+      <ul>
+        <li><strong>Dread (Cost: 1d6).</strong> The target must succeed on a Wisdom saving throw or have the Frightened condition until the end of its next turn.</li>
+        <li><strong>Contrition (Cost: 1d6).</strong> Until the end of its next turn, the target subtracts 1d4 from its attack rolls and saving throws.</li>
+        <li><strong>Truthbound (Cost: 2d6).</strong> The target must succeed on a Wisdom saving throw or be unable to speak a deliberate lie for 1 minute. This lets a fight set up the interrogation that follows.</li>
+      </ul>
+    </section>
+
+    <section class="feature" id="last-rites">
+      <span class="lvl">Level 13</span>
+      <h2>Last Rites</h2>
+      <p><em>Investigation.</em> You gain these benefits:</p>
+      <ul>
+        <li><strong>Speak for the Dead.</strong> You can cast <em>Speak with Dead</em> without expending a spell slot. Once you do, you can't do so again until you finish a Short or Long Rest. When you cast <em>Speak with Dead</em>, the corpse can't lie to you or deliberately evade your questions.</li>
+        <li><strong>Divine Certainty.</strong> You always know when a creature you can see within 30 feet of you speaks a deliberate lie. This doesn't expend a use of Hear Confession.</li>
+      </ul>
+    </section>
+
+    <section class="feature" id="judgment">
+      <span class="lvl">Level 17</span>
+      <h2>Judgment</h2>
+      <p><em>Combat.</em> As a Bonus Action, you name the sins of a creature you can see within 60 feet of you. For 1 minute, the creature can't regain Hit Points or have the Invisible condition, you know its exact location as long as it's within 1 mile of you, and your Sneak Attack damage against it ignores Resistance.</p>
+      <p>Once you use this feature, you can't use it again until you finish a Long Rest unless you expend a level 3 spell slot to use it again.</p>
+    </section>
+
+    <aside class="playtest">
+      <span class="label sm gold">Playtest questions</span>
+      <p>Four things I want to hear about from your table.</p>
+      <ul>
+        <li><strong>Divine Cunning at levels 5 to 8.</strong> Before Penance arrives, a Wisdom-based DC makes Trip, Poison, and Withdraw slightly less reliable than a normal Rogue's. Does that dip feel bad at the table?</li>
+        <li><strong>Truthbound in social scenes.</strong> It's priced as a combat option, but it may get used mostly to set up interrogations. Is 2d6 the right cost?</li>
+        <li><strong>Judgment's anti-healing.</strong> Shutting off all healing for a minute is strong against regenerating bosses like trolls and vampires. Does it feel like a capstone, or like a hard counter?</li>
+        <li><strong>Assassin's Approach.</strong> How does it compare to <em>Pass without Trace</em>, and is Advantage on Stealth plus silence redundant for a Rogue who already has Expertise? The fall protection is unlimited on purpose, so tell me if anyone abuses it, such as with instant long drops to ambush or escape.</li>
+      </ul>
+      <span class="label sm">v0.1 Playtest: first public release</span>
+    </aside>
+
+    <aside class="signup" aria-label="Newsletter">
+      <span class="label sm gold">Join the mailing list</span>
+      <h3>Take a long rest, we'll wake you for the loot.</h3>
+      <p>New subclasses, game tips, and table-tested ideas delivered to your inbox.</p>
+      <a class="btn-gold" href="index.html#newsletter">I Cast "Subscribe"</a>
+    </aside>
+  </article>
+
+  <nav class="toc" aria-label="On this page">
+    <span class="label sm">On this page</span>
+    <ol>
+      <li><a href="#spellcasting">Spellcasting</a></li>
+      <li><a href="#confessor-spells">Confessor Spells</a></li>
+      <li><a href="#assassins-approach">Assassin's Approach</a></li>
+      <li><a href="#hear-confession">Hear Confession</a></li>
+      <li><a href="#divine-cunning">Divine Cunning</a></li>
+      <li><a href="#penance">Penance</a></li>
+      <li><a href="#last-rites">Last Rites</a></li>
+      <li><a href="#judgment">Judgment</a></li>
+    </ol>
+  </nav>
+</div>
+</main>
+
+<footer>
+  <p class="first">Long Rest Press · a Clark Consolidated label · New releases every week</p>
+  <p>Inspired by <em>Elden Ring</em> by FromSoftware and Bandai Namco Entertainment. This is unofficial fan work, not affiliated with or endorsed by either of them.</p>
+  <p>Long Rest Press content is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC.</p>
+</footer>
+</div>
+</body>
+</html>
